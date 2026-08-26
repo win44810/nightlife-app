@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-midnight-950 text-slate-100 antialiased;
+    overscroll-behavior-y: none;
+    font-feature-settings: "tnum";
+  }
+  /* scrollbar */
+  ::-webkit-scrollbar {
+    width: 0px;
+    height: 0px;
+  }
+}
+
+@layer components {
+  .neon-text-cyan {
+    color: #22d3ee;
+    text-shadow: 0 0 8px rgba(34, 211, 238, 0.6);
+  }
+  .neon-text-pink {
+    color: #ec4899;
+    text-shadow: 0 0 8px rgba(236, 72, 153, 0.6);
+  }
+  .glass {
+    @apply bg-midnight-800/70 backdrop-blur-xl border border-white/5;
+  }
+  .neon-border-cyan {
+    border: 1px solid rgba(34, 211, 238, 0.5);
+    box-shadow: 0 0 18px rgba(34, 211, 238, 0.25), inset 0 0 12px rgba(34, 211, 238, 0.08);
+  }
+  .neon-border-pink {
+    border: 1px solid rgba(236, 72, 153, 0.5);
+    box-shadow: 0 0 18px rgba(236, 72, 153, 0.25), inset 0 0 12px rgba(236, 72, 153, 0.08);
+  }
+  .shimmer-bg {
+    background: linear-gradient(90deg, rgba(255,255,255,0.02) 0%, rgba(255,255,255,0.06) 50%, rgba(255,255,255,0.02) 100%);
+    background-size: 1000px 100%;
+    @apply animate-shimmer;
+  }
+}
